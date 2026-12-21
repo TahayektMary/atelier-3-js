@@ -1,0 +1,15 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Al-Qur’ān Al-Karīm</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<nav><strong>القرآن الكريم</strong><a href="#voix">Récitateurs</a><a href="#sourates">Sourates</a><input id="searchInput" type="search" placeholder="Rechercher une sourate..."></nav>
+<header><h1>Al-Qur’ān Al-Karīm</h1><p>Écoutez le Coran en ligne, sourate par sourate.</p>
+<select id="reciterSelect" aria-label="Récitant"></select> <button id="randomBtn">Surprends-moi</button></header>
+<div class="page">
+<p id="statusMessage">Chargement...</p>
+<h2 id="voix">Choisir une voix</h2><div id="reciters" class="voices"></div>
+<h2>Accès direct</h2><div id="quick" class="chips"></div>
+<section id="highlight"></section>
+<div class="head" id="sourates"><h2>Les sourates <small id="trackCount"></small></h2><button id="sortBtn">Trier par versets</button></div>
+<main id="tracksContainer"></main>
+</div>
+<footer id="player"><div><button id="prevBtn" aria-label="Précédente">⏮</button><button id="nextBtn" aria-label="Suivante">⏭</button><span id="now">Choisissez une sourate</span></div><audio id="audio" controls></audio></footer>
+<script src="quran.js" defer></script></body></html>
